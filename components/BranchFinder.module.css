@@ -1,0 +1,204 @@
+.finderSection {
+  background: var(--bg-lavender);
+  border-radius: var(--radius-lg);
+  padding: 48px;
+  box-shadow: var(--shadow-sm);
+  margin-top: -40px;
+  position: relative;
+  z-index: 10;
+  border: 1px solid rgba(55, 39, 110, 0.08);
+}
+
+.title {
+  font-family: var(--font-headings);
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: var(--text-light);
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.searchForm {
+  display: flex;
+  max-width: 600px;
+  margin: 0 auto 36px;
+  gap: 12px;
+  background: #ffffff;
+  padding: 8px;
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-md);
+  border: 1px solid rgba(55, 39, 110, 0.15);
+}
+
+.inputWrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  padding-left: 16px;
+}
+
+.inputIcon {
+  color: var(--accent-teal);
+  flex-shrink: 0;
+}
+
+.input {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 1rem;
+  font-family: var(--font-body);
+  width: 100%;
+  color: var(--text-dark);
+}
+
+.input::placeholder {
+  color: #9ca3af;
+}
+
+.searchButton {
+  background: var(--primary);
+  color: #ffffff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all var(--transition-fast);
+}
+
+.searchButton:hover {
+  background: var(--secondary);
+  box-shadow: 0 4px 12px rgba(144, 82, 139, 0.3);
+}
+
+.resultsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.branchCard {
+  background: #ffffff;
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid #f3f4f6;
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition-normal);
+  animation: fadeIn var(--transition-normal) forwards;
+}
+
+.branchCard:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--accent-cyan);
+}
+
+.branchName {
+  font-family: var(--font-headings);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.detailRow {
+  display: flex;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: var(--text-light);
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.detailIcon {
+  color: var(--accent-teal);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.cardActions {
+  display: flex;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.btnCall {
+  flex: 1;
+  background: var(--accent-teal);
+  color: #ffffff;
+  text-align: center;
+  padding: 10px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: all var(--transition-fast);
+}
+
+.btnCall:hover {
+  background: #14556a;
+}
+
+.btnEmail {
+  flex: 1;
+  background: var(--bg-light);
+  color: var(--primary);
+  text-align: center;
+  padding: 10px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.85rem;
+  border: 1px solid var(--bg-lavender);
+  transition: all var(--transition-fast);
+}
+
+.btnEmail:hover {
+  background: var(--bg-lavender);
+}
+
+.noResults {
+  text-align: center;
+  color: var(--text-light);
+  font-size: 1rem;
+  grid-column: 1 / -1;
+  padding: 24px;
+}
+
+@media (max-width: 640px) {
+  .finderSection {
+    padding: 24px;
+  }
+  .searchForm {
+    flex-direction: column;
+    background: transparent;
+    padding: 0;
+    box-shadow: none;
+    border: none;
+    border-radius: 0;
+  }
+  .inputWrapper {
+    background: #ffffff;
+    padding: 14px 16px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(55, 39, 110, 0.15);
+  }
+  .searchButton {
+    width: 100%;
+    border-radius: var(--radius-md);
+    padding: 14px;
+  }
+}

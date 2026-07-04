@@ -1,0 +1,44 @@
+[
+  {
+    "id": "home-care",
+    "title": "Home Care & Support",
+    "description": "Personalised, compassionate care enabling you to live safely and independently at home with tailored support for daily living.",
+    "longDescription": "Our core home care services focus on assisting with daily activities, personal care, medication management, and meal preparation, ensuring you or your loved ones can stay safe and comfortable in familiar surroundings.",
+    "icon": "home"
+  },
+  {
+    "id": "social-visits",
+    "title": "Social & Assisted Visits",
+    "description": "Friendly support with shopping, laundry, ironing, cleaning, social outings, companionship - helping you stay independent and connected.",
+    "longDescription": "Loneliness and isolation can affect well-being. Our companions provide friendly visits, assist with household tasks, accompany clients to doctor appointments, and participate in social activities together.",
+    "icon": "smile"
+  },
+  {
+    "id": "respite-care",
+    "title": "Respite Care",
+    "description": "Regular or short-term respite care at home for primary caregivers, ensuring peace of mind and quality support for your loved ones.",
+    "longDescription": "Caring for a loved one is rewarding but demanding. Our respite care services give family carers a much-needed break, knowing their loved one is receiving dedicated, professional care at home.",
+    "icon": "heart"
+  },
+  {
+    "id": "dementia-support",
+    "title": "Dementia Support",
+    "description": "Specially trained Care Assistants deliver bespoke dementia care at home, caring with compassion, dignity, and expert understanding.",
+    "longDescription": "We understand the unique challenges of living with dementia. Our care workers receive specialised training to provide patient, sensory-cognitive support that encourages comfort, familiarity, and dignity.",
+    "icon": "brain"
+  },
+  {
+    "id": "physical-disabilities",
+    "title": "Physical Disabilities Care",
+    "description": "Bespoke assistance for individuals with physical impairments, helping them manage daily routines and enhance their autonomy.",
+    "longDescription": "Our physical disability care is tailored to promote independence. We support clients with mobility, transfers, personal hygiene, and adapting daily tasks to suit their individual capabilities.",
+    "icon": "activity"
+  },
+  {
+    "id": "palliative-care",
+    "title": "Palliative Care",
+    "description": "Supportive end-of-life care focused on pain management, comfort, and emotional support for both clients and their families.",
+    "longDescription": "We provide gentle, compassionate care for individuals in the advanced stages of an illness, prioritising dignity, comfort, and peace of mind during sensitive times.",
+    "icon": "feather"
+  }
+]

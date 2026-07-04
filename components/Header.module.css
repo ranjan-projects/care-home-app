@@ -1,0 +1,279 @@
+.header {
+  width: 100%;
+  background: #ffffff;
+  box-shadow: var(--shadow-sm);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  font-family: var(--font-body);
+}
+
+.topBar {
+  background: var(--primary);
+  color: #ffffff;
+  font-size: 0.85rem;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.topContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.leftLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent-cyan);
+  font-weight: 500;
+}
+
+.leftLink:hover {
+  color: #ffffff;
+}
+
+.rightMenus {
+  display: flex;
+  gap: 24px;
+}
+
+.dropdownWrapper {
+  position: relative;
+}
+
+.dropdownTrigger {
+  background: none;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 4px 0;
+  font-family: inherit;
+}
+
+.dropdownTrigger:hover {
+  color: var(--accent-pink);
+}
+
+.dropdownIcon {
+  width: 12px;
+  height: 12px;
+  transition: transform var(--transition-fast);
+}
+
+.dropdownActive .dropdownIcon {
+  transform: rotate(180deg);
+}
+
+.dropdownList {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: #ffffff;
+  box-shadow: var(--shadow-lg);
+  border-radius: var(--radius-sm);
+  width: 220px;
+  padding: 8px 0;
+  margin-top: 8px;
+  display: none;
+  animation: fadeIn var(--transition-fast) forwards;
+}
+
+.dropdownActive .dropdownList {
+  display: block;
+}
+
+.dropdownItem {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 16px;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.dropdownItem:last-child {
+  border-bottom: none;
+}
+
+.branchLabel {
+  font-size: 0.75rem;
+  color: var(--text-light);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.branchPhone {
+  font-size: 0.9rem;
+  color: var(--primary);
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.branchPhone:hover {
+  color: var(--accent-teal);
+}
+
+/* Main Nav Bar */
+.mainBar {
+  padding: 16px 0;
+}
+
+.mainContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: var(--font-headings);
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logoSpan {
+  color: var(--accent-teal);
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+}
+
+.navItem {
+  position: relative;
+}
+
+.navAnchor {
+  color: var(--text-dark);
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 8px 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.navAnchor:hover {
+  color: var(--accent-teal);
+}
+
+/* Mega Menu Dropdown */
+.megaMenu {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ffffff;
+  box-shadow: var(--shadow-premium);
+  border-radius: var(--radius-md);
+  width: 900px;
+  padding: 24px;
+  margin-top: 16px;
+  display: none;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  animation: slideUp var(--transition-normal) forwards;
+}
+
+.megaItemActive .megaMenu {
+  display: grid;
+}
+
+.megaCard {
+  background: var(--bg-light);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+  border: 1px solid var(--bg-lavender);
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition-normal);
+}
+
+.megaCard:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-pink);
+  box-shadow: var(--shadow-md);
+}
+
+.megaCardIcon {
+  color: var(--accent-teal);
+  margin-bottom: 12px;
+}
+
+.megaCardTitle {
+  font-family: var(--font-headings);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.megaCardArrow {
+  width: 14px;
+  height: 14px;
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: all var(--transition-fast);
+}
+
+.megaCard:hover .megaCardArrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.megaCardDesc {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  line-height: 1.4;
+}
+
+/* Mobile Toggle */
+.mobileMenuToggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.burgerLine {
+  display: block;
+  width: 24px;
+  height: 3px;
+  background: var(--primary);
+  margin: 5px 0;
+  transition: var(--transition-fast);
+}
+
+@media (max-width: 1024px) {
+  .megaMenu {
+    width: 600px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .rightMenus {
+    display: none;
+  }
+  .navLinks {
+    display: none;
+  }
+  .mobileMenuToggle {
+    display: block;
+  }
+}

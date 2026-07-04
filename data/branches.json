@@ -1,0 +1,80 @@
+{
+  "care": [
+    {
+      "id": "edinburgh",
+      "name": "Edinburgh",
+      "phone": "0131 656 7310",
+      "email": "edinburgh@ranjancare.co.uk",
+      "address": "12 Hill Street, Edinburgh, EH2 3JZ",
+      "postcodes": ["EH1", "EH2", "EH3", "EH4", "EH5", "EH6", "EH7", "EH8", "EH9", "EH10", "EH11", "EH12"]
+    },
+    {
+      "id": "dundee",
+      "name": "Dundee",
+      "phone": "01382 813490",
+      "email": "dundee@ranjancare.co.uk",
+      "address": "Unit 4, Technology Park, Dundee, DD2 1TY",
+      "postcodes": ["DD1", "DD2", "DD3", "DD4", "DD5"]
+    },
+    {
+      "id": "lothians",
+      "name": "Lothians",
+      "phone": "0131 448 1051",
+      "email": "lothians@ranjancare.co.uk",
+      "address": "Midlothian Innovation Centre, Penicuik, EH25 9RE",
+      "postcodes": ["EH18", "EH19", "EH20", "EH21", "EH22", "EH23", "EH24", "EH25", "EH26"]
+    },
+    {
+      "id": "greater-glasgow",
+      "name": "Greater Glasgow",
+      "phone": "0141 427 3665",
+      "email": "glasgow.west@ranjancare.co.uk",
+      "address": "Centrum Offices, 38 Queen St, Glasgow, G1 3DX",
+      "postcodes": ["G11", "G12", "G13", "G14", "G15", "G20", "G61", "G62"]
+    },
+    {
+      "id": "glasgow-central",
+      "name": "Glasgow Central",
+      "phone": "0141 418 0606",
+      "email": "glasgow.central@ranjancare.co.uk",
+      "address": "George Square Offices, Glasgow, G2 1DU",
+      "postcodes": ["G1", "G2", "G3", "G4", "G5", "G21", "G22", "G31", "G32"]
+    },
+    {
+      "id": "lanarkshire",
+      "name": "Lanarkshire",
+      "phone": "01236 739947",
+      "email": "lanarkshire@ranjancare.co.uk",
+      "address": "Atrium Business Centre, North Lanarkshire, G67 1HU",
+      "postcodes": ["ML1", "ML2", "ML3", "ML4", "ML5", "ML6", "G67", "G68"]
+    },
+    {
+      "id": "inverclyde",
+      "name": "Inverclyde",
+      "phone": "01505 874069",
+      "email": "inverclyde@ranjancare.co.uk",
+      "address": "Gryffe Chambers, Bridge of Weir, PA11 3PN",
+      "postcodes": ["PA11", "PA13", "PA14", "PA15", "PA16"]
+    }
+  ],
+  "recruitment": [
+    {
+      "id": "east-scotland-rec",
+      "name": "East of Scotland",
+      "phone": "0131 656 7319",
+      "email": "recruitment.east@ranjancare.co.uk"
+    },
+    {
+      "id": "dundee-rec",
+      "name": "Dundee Recruitment",
+      "phone": "07546 304126",
+      "email": "recruitment.dundee@ranjancare.co.uk"
+    },
+    {
+      "id": "west-scotland-rec",
+      "name": "West of Scotland",
+      "phone": "0141 427 3665 (Option 2)",
+      "email": "recruitment.west@ranjancare.co.uk"
+    }
+  ]
+}

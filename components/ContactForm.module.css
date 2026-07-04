@@ -1,0 +1,177 @@
+.section {
+  background: #ffffff;
+  padding: 80px 0;
+  font-family: var(--font-body);
+}
+
+.sectionHeader {
+  max-width: 700px;
+  margin: 0 auto 56px;
+  text-align: center;
+}
+
+.title {
+  font-family: var(--font-headings);
+  font-size: 2.3rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  color: var(--text-light);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+.formCard {
+  background: var(--bg-light);
+  border: 1px solid var(--bg-lavender);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+.cardTitle {
+  font-family: var(--font-headings);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.cardSubtitle {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  margin-bottom: 28px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.input, .select, .textarea {
+  background: #ffffff;
+  border: 1px solid var(--bg-lavender);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  color: var(--text-dark);
+  outline: none;
+  transition: all var(--transition-fast);
+}
+
+.input:focus, .select:focus, .textarea:focus {
+  border-color: var(--accent-teal);
+  box-shadow: 0 0 0 3px rgba(28, 118, 146, 0.1);
+}
+
+.textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* File upload input styling */
+.fileUploadArea {
+  position: relative;
+  border: 2px dashed var(--bg-lavender);
+  border-radius: var(--radius-sm);
+  padding: 20px;
+  text-align: center;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.fileUploadArea:hover {
+  border-color: var(--accent-pink);
+  background: rgba(235, 170, 184, 0.05);
+}
+
+.fileInput {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.uploadIcon {
+  color: var(--accent-teal);
+  margin-bottom: 8px;
+}
+
+.uploadText {
+  font-size: 0.85rem;
+  color: var(--text-light);
+}
+
+.uploadText strong {
+  color: var(--primary);
+}
+
+.btnSubmit {
+  background: var(--primary);
+  color: #ffffff;
+  border: none;
+  padding: 14px 28px;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: inherit;
+}
+
+.btnSubmit:hover {
+  background: var(--secondary);
+  box-shadow: 0 4px 12px rgba(144, 82, 139, 0.3);
+}
+
+/* Success notification message styling */
+.successMsg {
+  background: rgba(16, 185, 129, 0.1);
+  color: #065f46;
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  padding: 16px;
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 20px;
+  text-align: center;
+  animation: fadeIn var(--transition-fast) forwards;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .formCard {
+    padding: 24px;
+  }
+}
